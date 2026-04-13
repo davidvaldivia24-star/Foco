@@ -1,4 +1,4 @@
-# Foco 📱
+# Foco 
 
 Aplicación móvil de productividad personal desarrollada con React Native, Node.js y MongoDB.
 
