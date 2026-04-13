@@ -1,0 +1,39 @@
+{
+  "expo": {
+    "name": "Foco",
+    "slug": "foco-frontend",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": false,
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#B8D4E8"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.foco.app"
+    },
+    "android": {
+      "package": "com.foco.app",
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#B8D4E8"
+      },
+      "usesCleartextTraffic": true
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      "@react-native-community/datetimepicker"
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "8f7ede51-bc11-476d-b26c-c9fe2cc2ca08"
+      }
+    }
+  }
+}
