@@ -51,29 +51,7 @@ foco/
 
 ---
 
-## Instalación y desarrollo local
 
-### Backend
-
-```bash
-cd foco-backend
-npm install
-cp .env.example .env
-# Edita .env con tu MONGO_URI y JWT_SECRET
-npm run dev
-```
-
-### Frontend
-
-```bash
-cd foco-frontend
-npm install
-npx expo start
-```
-
-Escanea el QR con Expo Go en tu móvil o pulsa `w` para abrir en el navegador.
-
----
 
 ## Variables de entorno del backend
 
@@ -133,5 +111,5 @@ El frontend sigue el patrón **MVVM**:
 
 ## Autor
 
-David — 2º DAM Dual  
-Módulo: DWEC | Profesor: Carlos Basulto Pardo
+David Valdivia — 2º DAM Dual  
+Módulo: Programación Multimedia y Dispositos Móviles
